@@ -1,4 +1,4 @@
-I define liberalism as enlightenment political philosophy.
+I define liberalism as "enlightenment political philosophy".
 
 [Wikipedia's Definition](https://en.wikipedia.org/wiki/Liberalism)
 
