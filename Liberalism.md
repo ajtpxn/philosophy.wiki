@@ -1,4 +1,4 @@
-This is a placeholder for a definition of liberalism.
+I define liberalism as enlightenment political philosophy.
 
 [Wikipedia's Definition](https://en.wikipedia.org/wiki/Liberalism)
 
