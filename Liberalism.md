@@ -1,2 +1,2 @@
-### _noun_
+### noun
 enlightenment political philosophy
