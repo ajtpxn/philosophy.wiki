@@ -1,6 +1,1 @@
-### noun
-enlightenment political philosophy
-
-#### notes
-
-Liberalism is characterized by individualism, capitalism, secularism, and other errors.
+an enlightenment political and social philosophy, founded by John Locke, that claims to promote individual rights, civil liberties, democracy, and free enterprise.
