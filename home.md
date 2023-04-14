@@ -1,4 +1,4 @@
-A glossary of often undefined or poorly defined terms. An attempt to help bring people together in more productive dialogue.
+A glossary of undefined or poorly defined terms. An attempt to bring people together in more productive dialogue.
 
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
@@ -11,6 +11,7 @@ A glossary of often undefined or poorly defined terms. An attempt to help bring 
 
 
 ### liberalism
+noun
 
 an enlightenment political philosophy, founded by John Locke, that claims to promote individual rights, civil liberties, democracy, and free enterprise.
 
