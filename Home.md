@@ -4,18 +4,18 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
-- [Liberalism](#liberalism)
-- [Capitalism](#capitalism)
+- [liberalism](#liberalism)
+- [capitalism](#capitalism)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 
-### Liberalism
+### liberalism
 
 an enlightenment political philosophy, founded by John Locke, that claims to promote individual rights, civil liberties, democracy, and free enterprise.
 
 for more see: [Discussion of Liberalism](https://github.com/ajtpxn/philosophy/wiki/Discussion-of-Liberalism)
 
-### Capitalism
+### capitalism
 
 This is a placeholder for a definition of capitalism.
