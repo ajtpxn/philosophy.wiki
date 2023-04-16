@@ -8,12 +8,6 @@ A glossary of undefined or poorly defined terms. An attempt to bring people toge
     - [liberalism](#liberalism)
     - [capitalism](#capitalism)
     - [law](#law)
-- [tutorials](#tutorials)
-  - [Tutorial: Configure attribute writeback from Azure AD to Workday](#tutorial-configure-attribute-writeback-from-azure-ad-to-workday)
-    - [Part 1: Adding the Writeback connector app and creating the connection to Workday](#part-1-adding-the-writeback-connector-app-and-creating-the-connection-to-workday)
-    - [Part 2: Configure writeback attribute mappings](#part-2-configure-writeback-attribute-mappings)
-    - [Important](#important)
-    - [Tip](#tip)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -41,3 +35,5 @@ noun
 "they were taken to court for breaking the law"
 2. a rule defining correct procedure or behavior in a sport.
 "the laws of the game"
+3. custom
+4. custom that has the power of law
